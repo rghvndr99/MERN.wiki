@@ -1,5 +1,12 @@
-## Description
-Basically, this application is used to show/list down all the product based on below usecases:
+# Tech stack
+ * MongoDB 
+ * Nodejs 
+ * Reactjs
+ * SASS
+ * Webpack
+
+# Functionality 
+This application is used to show/list down all the product based on below usecases:
 * For logged-off user
    it will list all the product 
 
@@ -23,11 +30,6 @@ Basically, this application is used to show/list down all the product based on b
      ![update product](https://github.com/rghvndr99/repo-code-snippet/blob/master/MERN/UpdateItems.PNG)
 
 
-Tech stack
- * MongoDB 
- * Nodejs 
- * Reactjs
- * SASS
- * Webpack
+
 
 
